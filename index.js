@@ -1,17 +1,16 @@
-const str = 'текст';          // string
-const num = 42;               // number
-const bool = true;            // boolean
-const empty = null;           // null
-const notDefined = undefined; // undefined
-const obj = { key: 'value' }; // object (ссылочный тип)
+let value = 10;     // число
+value = 'текст';    // теперь строка — ошибки не будет
+console.log(value); // 'текст'
 
-const city = {
-    name: 'My city',
-    population: 8000000
-  };
-  
-  city.name = 'Dzerzhinsk';      // изменение свойства
-  city.country = 'RUSSIA';         // добавление свойства
-  delete city.population;       // удаление свойства
-  
-  console.log(city);
+const fixed = 100;
+// fixed = 200;     // ошибка: Assignment to constant variable
+
+
+const name = 'Андрей';
+const age = 23;
+const userProfile = {
+  name,    // вместо name: name
+  age,     // вместо age: age
+  isStudent: false
+};
+console.log(userProfile);
